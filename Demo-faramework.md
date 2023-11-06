@@ -38,7 +38,7 @@
 
 ### Test cases description:
 
-####Login Page:
+#### Login Page:
 
 #### Check login with standard user
 Checking login with the standard user credentials
@@ -66,10 +66,18 @@ ER: The user is logged in, and the inventory page is visible
 
 #### Scenarios:
 
-Check add to cart scenario and go back
-Check add to cart scenario and checkout
-Check the hamburger button
-Check ZA sorting
-Check AZ sorting
-Check LOHI sorting
-Check HILO sorting
+#### Check add to cart scenario and go back
+
+##### Adding to cart every visible items
+1. Checking the cart's bage counter
+1. Going to cart
+1. Checking the cont of items in the cart
+1. Going back to the inventory page
+1. Checking that all inventory page elements are visible
+
+##### Check add to cart scenario and checkout
+##### Check the hamburger button
+##### Check ZA sorting
+##### Check AZ sorting
+##### Check LOHI sorting
+##### Check HILO sorting
