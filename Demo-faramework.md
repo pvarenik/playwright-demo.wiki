@@ -40,27 +40,27 @@
 
 #### Login Page:
 
-#### Check login with standard user
+##### Check login with standard user
 Checking login with the standard user credentials
 ER: The user is logged in, and the inventory page is visible
 
-#### Check login with locked user
+##### Check login with locked user
 Checking login with the locked user credentials
 ER: Error message, and the user is not logged in
 
-#### Check login with the problem user
+##### Check login with the problem user
 Checking login with the problem user credentials
 ER: The user is logged in, and the inventory page is visible
 
-#### Check login with error user
+##### Check login with error user
 Checking login with the error user credentials
 ER: The user is logged in, and the inventory page is visible
 
-#### Check login with performance user
+##### Check login with performance user
 Checking login with the performance user credentials
 ER: The user is logged in, and the inventory page is visible
 
-#### Check login with visual user
+##### Check login with visual user
 Checking login with the visual user credentials
 ER: The user is logged in, and the inventory page is visible
 
