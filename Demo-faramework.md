@@ -68,16 +68,49 @@ ER: The user is logged in, and the inventory page is visible
 
 #### Check add to cart scenario and go back
 
-##### Adding to cart every visible items
+1. Adding to the cart every visible item
 1. Checking the cart's bage counter
 1. Going to cart
-1. Checking the cont of items in the cart
+1. Checking the count of items in the cart
 1. Going back to the inventory page
 1. Checking that all inventory page elements are visible
 
 ##### Check add to cart scenario and checkout
+
+1. Adding to the cart every visible item
+1. Checking the cart's bage counter
+1. Going to cart
+1. Checking the count of items in the cart
+1. Going to the checkout page
+1. Checking the checkout page elements
+1. Randomly fill in the checkout fields and go to the next page
+1. Checking the count of items again
+1. Click the "Finish" button
+1. Checking the elements on the new page
+1. Clicking the "Back Home" button
+1. Checking the inventory page elements
+
 ##### Check the hamburger button
-##### Check ZA sorting
+
+1. Clicking the hamburger menu
+1. Checking that all of the elements of the side menu are visible
+
 ##### Check AZ sorting
+
+1. Chousing AZ sorting
+1. Checking that all of the items are sorted in alphabetical order
+
+##### Check ZA sorting
+
+1. Chousing ZA sorting
+1. Checking that all of the items are sorted in back alphabetical order
+
 ##### Check LOHI sorting
+
+1. Chousing LOHI sorting
+1. Checking that all of the items are sorted from low price to high
+
 ##### Check HILO sorting
+
+1. Chousing HILO sorting
+1. Checking that all of the items are sorted from high price to low
