@@ -1,4 +1,5 @@
 # This is the demo playwright framework.
+Here you can see the most prioritized test cases
 
 ### Technical stack:
 * Playwright
@@ -46,7 +47,7 @@ ER: The user is logged in, and the inventory page is visible
 
 ##### Check login with locked user
 Checking login with the locked user credentials
-ER: Error message, and the user is not logged in
+ER: Error message and the user is not logged in
 
 ##### Check login with the problem user
 Checking login with the problem user credentials
@@ -56,7 +57,7 @@ ER: The user is logged in, and the inventory page is visible
 Checking login with the error user credentials
 ER: The user is logged in, and the inventory page is visible
 
-##### Check login with performance user
+##### Check login with the performance user
 Checking login with the performance user credentials
 ER: The user is logged in, and the inventory page is visible
 
@@ -66,7 +67,7 @@ ER: The user is logged in, and the inventory page is visible
 
 #### Scenarios:
 
-#### Check add to cart scenario and go back
+##### Check add to cart scenario and go back
 
 1. Adding to the cart every visible item
 1. Checking the cart's bage counter
