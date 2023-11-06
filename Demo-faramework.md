@@ -1,25 +1,25 @@
-# This is the demo framework.
+# This is the demo playwright framework.
 
-## Technical stack:
+### Technical stack:
 * Playwright
 * TypeScript
 * [Allure reports with GitHub Actions](https://pvarenik.github.io/playwright-demo/)
 
-## How to run:
+### How to run:
 `npm -ci`
 
 `npx playwright install --with-deps`
 
 `npx playwright test`
 
-## Required
+### Required
 .env file (or set up environment variables) with Base URL and credentials.
 
-## Browser are used (extendable):
+### Browser are used (extendable):
 * Google Chrome
 * Firefox
 
-## Testcases that were provided
+###  Testcases that were provided
 * Login page:
 1. Check login with standard user
 1. Check login with locked user
@@ -30,7 +30,7 @@
 * Inventory page:
 1. Check add to cart scenario and go back
 1. Check add to cart scenario and checkout
-1. Check hamburger button
+1. Check the hamburger button
 1. Check ZA sorting
 1. Check AZ sorting
 1. Check LOHI sorting
